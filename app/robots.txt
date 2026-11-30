@@ -1,4 +1,8 @@
 User-agent: *
 Allow: /
 
+Disallow: /_next/static/media/
+Disallow: /favicon.ico
+Disallow: /*.woff2
+
 Sitemap: https://strong8k-streams.com/sitemap.xml
