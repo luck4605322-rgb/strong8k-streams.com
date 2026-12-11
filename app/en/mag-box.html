@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Strong8K IPTV on MAG Box | Portal Setup and Error Fixes</title>
+  <meta name="description" content="Configure Strong8K IPTV on a MAG set-top box: portal URL setup, MAC address registration, stalker portal errors, and why MAG boxes behave differently from app-based devices." />
+  <link rel="canonical" href="https://strong8k-streams.com/en/mag-box" />
+  <link rel="alternate" hreflang="en" href="https://strong8k-streams.com/en/mag-box" />
+  <link rel="alternate" hreflang="x-default" href="https://strong8k-streams.com/en/mag-box" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Strong8K IPTV" />
+  <meta property="og:title" content="Strong8K IPTV on MAG Box | Portal Setup and Error Fixes" />
+  <meta property="og:description" content="Configure Strong8K IPTV on a MAG set-top box: portal URL setup, MAC address registration, stalker portal errors, and why MAG boxes behave differently from app-based devices." />
+  <meta property="og:url" content="https://strong8k-streams.com/en/mag-box" />
+  <meta property="og:image" content="https://strong8k-streams.com/assets/img/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/assets/icons/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg" />
+  <link rel="apple-touch-icon" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-3DQQSB0HBH"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-3DQQSB0HBH');</script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://strong8k-streams.com/"},{"@type":"ListItem","position":2,"name":"MAG Box Setup","item":"https://strong8k-streams.com/en/mag-box"}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I set up Strong8K IPTV on a MAG box?","acceptedAnswer":{"@type":"Answer","text":"Enter the portal URL under Settings → System Settings → Servers → Portals, register your MAC address with the subscription, then reboot the box."}},{"@type":"Question","name":"Why does my MAG say the portal is not available?","acceptedAnswer":{"@type":"Answer","text":"Either the portal URL is incorrect or the MAC address is not registered. Both must be correct before the portal will load."}},{"@type":"Question","name":"Do MAG boxes use usernames and passwords?","acceptedAnswer":{"@type":"Answer","text":"No. MAG devices authenticate by MAC address against a portal, so credentials are not used."}},{"@type":"Question","name":"Can I move my subscription to a different MAG box?","acceptedAnswer":{"@type":"Answer","text":"Yes, but the registered MAC must be updated. Send the new MAC and the change is applied to the account."}},{"@type":"Question","name":"Which MAG models work with Strong8K IPTV?","acceptedAnswer":{"@type":"Answer","text":"Standard MAG 254, 322, 324 and 420 series models work through the portal. Very old models may lack codec support for modern streams."}},{"@type":"Question","name":"Why is the channel list empty after the portal loads?","acceptedAnswer":{"@type":"Answer","text":"Usually an expired subscription or a MAC registered to a different account. This is checked on the account side, not the box."}}]}
+  </script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="brand" href="https://strong8k-streams.com/" aria-label="Strong8K home">
+      <img src="/assets/img/logo-strong8k-256.png" alt="Strong8K gold TV logo" />
+      <span><strong>STRONG</strong>8K</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="https://strong8k-streams.com/#features">Features</a>
+      <a href="https://strong8k-streams.com/#channels">Channels</a>
+      <a href="https://strong8k-streams.com/#pricing">Pricing</a>
+      <a href="https://strong8k-streams.com/#reseller">Reseller</a>
+      <a href="https://strong8k-streams.com/en/setup-guides">Guides</a>
+      <a href="https://strong8k-streams.com/#faq">FAQ</a>
+    </nav>
+    <details class="lang-switch">
+      <summary><img class="flag-img" src="/assets/flags/gb.png" alt="" />EN</summary>
+      <div class="lang-menu">
+        <a href="https://strong8k-streams.com/"><img class="flag-img" src="/assets/flags/gb.png" alt="" />English</a>
+            <a href="https://strong8k-streams.com/es"><img class="flag-img" src="/assets/flags/es.png" alt="" />Español</a>
+            <a href="https://strong8k-streams.com/fr"><img class="flag-img" src="/assets/flags/fr.png" alt="" />Français</a>
+            <a href="https://strong8k-streams.com/de"><img class="flag-img" src="/assets/flags/de.png" alt="" />Deutsch</a>
+            <a href="https://strong8k-streams.com/pt"><img class="flag-img" src="/assets/flags/pt.png" alt="" />Português</a>
+      </div>
+    </details>
+    <a class="header-cta" href="https://wa.me/8618573887383" target="_blank" rel="noopener">Free Test</a>
+  </header>
+  <main>
+    <div class="section-pad" style="padding-bottom:0">
+      <nav aria-label="Breadcrumb" class="eyebrow">
+        <a href="https://strong8k-streams.com/">Home</a> / <span>MAG Box Setup</span>
+      </nav>
+    </div>
+
+    <section class="section-pad">
+      <div class="section-heading reveal">
+        <p class="eyebrow">MAG BOX SETUP</p>
+        <h1>Strong8K IPTV on a MAG box: portal setup and the errors that stop it working</h1>
+        <p>MAG boxes do not use usernames and passwords. They identify themselves by MAC address and load a portal URL, which is why a MAG that works perfectly on one provider can appear completely dead on another. This page covers the setup and the three errors that account for most MAG failures.</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://wa.me/8618573887383?text=Hi%20Strong8K%2C%20I%20want%20a%20free%20IPTV%20test." target="_blank" rel="noopener">Get Free Test on WhatsApp</a>
+        <a class="btn btn-ghost" href="https://t.me/IPTVstrong8k_admin" target="_blank" rel="noopener">Telegram</a>
+      </div>
+    </section>
+    <section class="section-pad">
+      <div class="section-heading reveal">
+        <h2>How MAG authentication differs from every other device</h2>
+      </div>      <p class="reveal">An app-based device logs in with credentials. A MAG box presents its hardware MAC address and asks the portal whether that address is registered. If the MAC is not in the provider's database, the box shows a portal error and no amount of password typing will fix it.</p>      <p class="reveal">This means the MAC address must be supplied when the subscription is created, not after. If you are switching providers, the MAC has to be re-registered on the new side — and if you are switching boxes, the MAC changes and the account must be updated.</p>      <div class="feature-grid">        <article class="feature-card reveal"><h3>Find your MAC</h3><p>It is printed on the box label and also shown in Settings → Network Info. Use the one the system reports, not the sticker, if they differ.</p></article>        <article class="feature-card reveal"><h3>Portal URL</h3><p>Settings → System Settings → Servers → Portals. Enter the portal address exactly as issued, including the port if one is given.</p></article>        <article class="feature-card reveal"><h3>Reboot required</h3><p>After changing the portal, save and reboot the box. MAG firmware does not always reload the portal cleanly without a restart.</p></article>        <article class="feature-card reveal"><h3>One portal at a time</h3><p>Loading two portals can make the box fall back to the wrong one after a firmware update. Keep one active.</p></article>      </div>    </section>
+    <section class="section-pad">
+      <div class="section-heading reveal">
+        <h2>The three errors that account for most MAG failures</h2>
+      </div>      <div class="faq-list">        <p class="reveal"><strong>'Portal is not available' or a blank portal screen.</strong> The portal URL is wrong, has a trailing slash that should not be there, or the MAC is not registered. Check both before contacting support.</p>        <p class="reveal"><strong>Portal loads but the channel list is empty.</strong> The MAC is registered to a different account, or the subscription has expired. This is an account issue, not a box issue.</p>        <p class="reveal"><strong>Box hangs on the loading screen.</strong> Usually firmware or a corrupted portal cache. Reboot first; if it persists, reset the portal settings and re-enter them.</p>      </div>    </section>
+    <section class="section-pad">
+      <div class="section-heading reveal">
+        <h2>When a MAG box is the right choice</h2>
+      </div>      <p class="reveal">MAG boxes remain popular with viewers who want a remote-only experience with no app store, no updates and no configuration menus. They behave like a traditional set-top box, which is exactly what some households want.</p>      <p class="reveal">The trade-off is flexibility. You cannot switch players, you cannot add a second provider easily, and firmware is rarely updated. If you value the appliance feel, a MAG is fine. If you want the best picture and the most features for the money, an Android box running a modern player will beat it.</p>    </section>
+    <section class="section-pad">
+      <div class="section-heading reveal">
+        <h2>Before you contact support about a MAG</h2>
+      </div>      <div class="faq-list">        <p class="reveal">Confirm the MAC address the box reports, not the one on the sticker, if they differ.</p>        <p class="reveal">Screenshot the exact portal error — the wording identifies the cause more reliably than a description.</p>        <p class="reveal">Confirm whether the account was created with your MAC in the first place. Most MAG problems are registration problems.</p>        <p class="reveal">Try a reboot before anything else. A meaningful share of MAG issues resolve on restart because the portal cache clears.</p>      </div>    </section>
+    <section class="section-pad" id="faq">
+      <div class="section-heading reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2>MAG Box Setup questions</h2>
+      </div>
+      <div class="faq-list">        <details class="reveal"><summary>How do I set up Strong8K IPTV on a MAG box?</summary><p>Enter the portal URL under Settings → System Settings → Servers → Portals, register your MAC address with the subscription, then reboot the box.</p></details>        <details class="reveal"><summary>Why does my MAG say the portal is not available?</summary><p>Either the portal URL is incorrect or the MAC address is not registered. Both must be correct before the portal will load.</p></details>        <details class="reveal"><summary>Do MAG boxes use usernames and passwords?</summary><p>No. MAG devices authenticate by MAC address against a portal, so credentials are not used.</p></details>        <details class="reveal"><summary>Can I move my subscription to a different MAG box?</summary><p>Yes, but the registered MAC must be updated. Send the new MAC and the change is applied to the account.</p></details>        <details class="reveal"><summary>Which MAG models work with Strong8K IPTV?</summary><p>Standard MAG 254, 322, 324 and 420 series models work through the portal. Very old models may lack codec support for modern streams.</p></details>        <details class="reveal"><summary>Why is the channel list empty after the portal loads?</summary><p>Usually an expired subscription or a MAC registered to a different account. This is checked on the account side, not the box.</p></details>      </div>
+    </section>
+    <section class="section-pad">
+      <div class="section-heading reveal">
+        <p class="eyebrow">RELATED GUIDES</p>
+        <h2>Continue with Strong8K IPTV</h2>
+      </div>
+      <div class="coverage-tags reveal">
+        <a class="badge" href="https://strong8k-streams.com/en/setup-guides">Setup Guides</a>
+        <a class="badge" href="https://strong8k-streams.com/en/channel-list">Channel List</a>
+        <a class="badge" href="https://strong8k-streams.com/en/free-trial">Free IPTV Test</a>
+        <a class="badge" href="https://strong8k-streams.com/en/pricing">Pricing & Plans</a>
+        <a class="badge" href="https://strong8k-streams.com/en/reseller-panel">Reseller Panel</a>
+        <a class="badge" href="https://strong8k-streams.com/en/firestick">Firestick Setup</a>
+        <a class="badge" href="https://strong8k-streams.com/en/smart-tv">Smart TV Setup</a>
+        <a class="badge" href="https://strong8k-streams.com/en/android-tv-box">Android TV Box</a>
+      </div>
+    </section>
+
+    <section class="section-pad contact-final" id="contact">
+      <div class="reveal">
+        <p class="eyebrow">START NOW</p>
+        <h2>Ready to test Strong8K IPTV?</h2>
+        <p>Request a free test, choose a personal plan, or open a reseller panel.</p>
+        <div class="contact-row">
+          <a class="btn btn-primary" href="https://wa.me/8618573887383" target="_blank" rel="noopener">Chat on WhatsApp</a>
+          <a class="btn btn-ghost" href="https://t.me/IPTVstrong8k_admin" target="_blank" rel="noopener">Telegram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <nav aria-label="Footer navigation" class="footer-nav">
+      <a href="https://strong8k-streams.com/en/free-trial">Free Trial</a>
+      <a href="https://strong8k-streams.com/en/pricing">Pricing</a>
+      <a href="https://strong8k-streams.com/en/reseller-panel">Reseller Panel</a>
+      <a href="https://strong8k-streams.com/en/firestick">Firestick</a>
+      <a href="https://strong8k-streams.com/en/smart-tv">Smart TV</a>
+      <a href="https://strong8k-streams.com/en/android-tv-box">Android TV Box</a>
+      <a href="https://strong8k-streams.com/en/apple-tv">Apple TV</a>
+      <a href="https://strong8k-streams.com/en/mag-box">MAG Box</a>
+      <a href="https://strong8k-streams.com/en/setup-guides">Setup Guides</a>
+      <a href="https://strong8k-streams.com/en/channel-list">Channel List</a>
+      <a href="https://strong8k-streams.com/en/xtream-codes">Xtream Codes</a>
+      <a href="https://strong8k-streams.com/en/strong-8k-vs-trex-4k">8K vs Trex 4K</a>
+    </nav>
+    <p>© 2026 Strong8K IPTV. All rights reserved.</p>
+    <p>Channel and VOD availability may vary by region, device and source.</p>
+  </footer>
+  <a class="floating-contact floating-whatsapp" href="https://wa.me/8618573887383" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp</a>
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>

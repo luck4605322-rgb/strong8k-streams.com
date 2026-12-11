@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Strong8K IPTV Setup Guides | Apps, M3U, EPG and Players</title>
+  <meta name="description" content="Central hub for Strong8K IPTV setup: choosing a player, M3U versus Xtream login, EPG configuration, connection limits and the settings that stop buffering on every device." />
+  <link rel="canonical" href="https://strong8k-streams.com/en/setup-guides" />
+  <link rel="alternate" hreflang="en" href="https://strong8k-streams.com/en/setup-guides" />
+  <link rel="alternate" hreflang="x-default" href="https://strong8k-streams.com/en/setup-guides" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Strong8K IPTV" />
+  <meta property="og:title" content="Strong8K IPTV Setup Guides | Apps, M3U, EPG and Players" />
+  <meta property="og:description" content="Central hub for Strong8K IPTV setup: choosing a player, M3U versus Xtream login, EPG configuration, connection limits and the settings that stop buffering on every device." />
+  <meta property="og:url" content="https://strong8k-streams.com/en/setup-guides" />
+  <meta property="og:image" content="https://strong8k-streams.com/assets/img/og-image.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="/assets/icons/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="/assets/icons/favicon.svg" />
+  <link rel="apple-touch-icon" href="/assets/icons/icon-180.png" />
+  <link rel="manifest" href="/site.webmanifest" />
+  <link rel="stylesheet" href="/assets/css/style.css" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-3DQQSB0HBH"></script>
+    <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-3DQQSB0HBH');</script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://strong8k-streams.com/"},{"@type":"ListItem","position":2,"name":"Setup Guides","item":"https://strong8k-streams.com/en/setup-guides"}]}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Should I use an M3U link or Xtream Codes login?","acceptedAnswer":{"@type":"Answer","text":"Use Xtream login whenever the app supports it — it gives separate live, VOD and EPG sections. Use M3U only where the app or device requires it."}},{"@type":"Question","name":"Which app should I install first?","acceptedAnswer":{"@type":"Answer","text":"TiviMate or IPTV Smarters on Android-based devices. On Apple TV or a Smart TV, choose a store player that accepts a remote M3U URL."}},{"@type":"Question","name":"Why is my EPG empty?","acceptedAnswer":{"@type":"Answer","text":"The EPG source was not set, or the player did not refresh. Add the EPG URL and force a manual refresh."}},{"@type":"Question","name":"The guide loads but the programmes are wrong, why?","acceptedAnswer":{"@type":"Answer","text":"Almost always a time zone mismatch set in the player. Correct the time zone and refresh the guide."}},{"@type":"Question","name":"Why does my stream stop when someone else starts watching?","acceptedAnswer":{"@type":"Answer","text":"You have reached the plan's simultaneous connection limit. Extra connections are added to the plan, not to the player."}},{"@type":"Question","name":"What internet speed do I need?","acceptedAnswer":{"@type":"Answer","text":"Around 25 Mbps is a practical floor for reliable HD, more headroom for 4K, and a wired connection is preferable to Wi-Fi at peak times."}}]}
+  </script>
+</head>
+<body>
+  <header class="site-header" id="top">
+    <a class="brand" href="https://strong8k-streams.com/" aria-label="Strong8K home">
+      <img src="/assets/img/logo-strong8k-256.png" alt="Strong8K gold TV logo" />
+      <span><strong>STRONG</strong>8K</span>
+    </a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="https://strong8k-streams.com/#features">Features</a>
+      <a href="https://strong8k-streams.com/#channels">Channels</a>
+      <a href="https://strong8k-streams.com/#pricing">Pricing</a>
+      <a href="https://strong8k-streams.com/#reseller">Reseller</a>
+      <a href="https://strong8k-streams.com/en/setup-guides">Guides</a>
+      <a href="https://strong8k-streams.com/#faq">FAQ</a>
+    </nav>
+    <details class="lang-switch">
+      <summary><img class="flag-img" src="/assets/flags/gb.png" alt="" />EN</summary>
+      <div class="lang-menu">
+        <a href="https://strong8k-streams.com/"><img class="flag-img" src="/assets/flags/gb.png" alt="" />English</a>
+            <a href="https://strong8k-streams.com/es"><img class="flag-img" src="/assets/flags/es.png" alt="" />Español</a>
+            <a href="https://strong8k-streams.com/fr"><img class="flag-img" src="/assets/flags/fr.png" alt="" />Français</a>
+            <a href="https://strong8k-streams.com/de"><img class="flag-img" src="/assets/flags/de.png" alt="" />Deutsch</a>
+            <a href="https://strong8k-streams.com/pt"><img class="flag-img" src="/assets/flags/pt.png" alt="" />Português</a>
+      </div>
+    </details>
+    <a class="header-cta" href="https://wa.me/8618573887383" target="_blank" rel="noopener">Free Test</a>
+  </header>
+  <main>
+    <div class="section-pad" style="padding-bottom:0">
+      <nav aria-label="Breadcrumb" class="eyebrow">
+        <a href="https://strong8k-streams.com/">Home</a> / <span>Setup Guides</span>
+      </nav>
+    </div>
+
+    <section class="section-pad">
+      <div class="section-heading reveal">
+        <p class="eyebrow">SETUP GUIDES</p>
+        <h1>Strong8K IPTV setup guides: pick the login type, then pick the player</h1>
+        <p>Almost every setup problem has the same root cause — the wrong login type for the app, or a player configured with settings that fight the stream. This hub explains the two login formats, how to choose a player per device, and the settings worth changing once.</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://wa.me/8618573887383?text=Hi%20Strong8K%2C%20I%20want%20a%20free%20IPTV%20test." target="_blank" rel="noopener">Get Free Test on WhatsApp</a>
+        <a class="btn btn-ghost" href="https://t.me/IPTVstrong8k_admin" target="_blank" rel="noopener">Telegram</a>
+      </div>
+    </section>
+    <section class="section-pad">
+      <div class="section-heading reveal">
+        <h2>M3U or Xtream Codes: the decision comes first</h2>
+      </div>      <p class="reveal">An M3U link is a single URL that contains the playlist. Paste it into a player and the channel list appears. It is simple and universally supported, but it carries no separate EPG or VOD structure, and rotating the link means regenerating the whole playlist.</p>      <p class="reveal">Xtream Codes login supplies a server address, a username and a password separately. Apps that support it can pull live channels, VOD and EPG as separate sections, which produces a far better interface. If your player supports Xtream, use it — it is the better format on every device that accepts it.</p>      <div class="feature-grid">        <article class="feature-card reveal"><h3>Use Xtream when supported</h3><p>Separate live, film and series sections plus a real EPG grid. This is the format that makes a player feel like a paid product.</p></article>        <article class="feature-card reveal"><h3>Use M3U when not</h3><p>Old TVs, some MAG portals and simple players only accept an M3U URL. It works, it is just a flatter experience.</p></article>        <article class="feature-card reveal"><h3>Never share the link</h3><p>An M3U URL is a live credential. Anyone who has it is using your connection. If it leaks, request a regeneration.</p></article>        <article class="feature-card reveal"><h3>Regenerate after a leak</h3><p>A regenerated link invalidates the old one everywhere. You will need to re-enter it on each device.</p></article>      </div>    </section>
+    <section class="section-pad">
+      <div class="section-heading reveal">
+        <h2>Player choice by device</h2>
+      </div>      <div class="faq-list">        <p class="reveal"><strong>Fire TV Stick:</strong> TiviMate for remote comfort, IPTV Smarters for simplicity. Both accept Xtream login.</p>        <p class="reveal"><strong>Android TV box:</strong> the same players, with more headroom for a large playlist and a full EPG grid.</p>        <p class="reveal"><strong>Samsung / LG Smart TV:</strong> store players are limited; choose one that accepts a remote M3U URL.</p>        <p class="reveal"><strong>Apple TV:</strong> App Store players only, and usually M3U rather than Xtream.</p>        <p class="reveal"><strong>MAG box:</strong> portal URL plus MAC registration — no player involved.</p>        <p class="reveal"><strong>Phone and tablet:</strong> the widest app selection, and the easiest place to paste credentials correctly.</p>      </div>    </section>
+    <section class="section-pad">
+      <div class="section-heading reveal">
+        <h2>The settings worth changing once, then leaving alone</h2>
+      </div>      <div class="faq-list">        <p class="reveal"><strong>Buffer:</strong> set 3–5 seconds and stop adjusting it. A fixed buffer recovers from short dips; 'auto' often restarts the stream instead.</p>        <p class="reveal"><strong>Hardware decoding:</strong> on for modern devices. Off for one specific misbehaving stream, not globally.</p>        <p class="reveal"><strong>Frame rate matching:</strong> on. This removes judder on 50 Hz sport shown on a 60 Hz output.</p>        <p class="reveal"><strong>EPG time zone:</strong> set in the player, not the device. A one-hour offset makes the whole guide look wrong.</p>        <p class="reveal"><strong>Startup channel:</strong> set one so the app opens on something instead of an empty grid.</p>      </div>    </section>
+    <section class="section-pad">
+      <div class="section-heading reveal">
+        <h2>EPG: why the guide is empty and how to fix it</h2>
+      </div>      <p class="reveal">An empty guide means the EPG source was not configured, or the player is looking for it in the wrong place. With Xtream login the EPG normally arrives automatically; with M3U you usually have to paste an EPG URL separately.</p>      <p class="reveal">After adding the URL, force a manual refresh rather than waiting. Then check the time zone setting, because a guide that loads but shows the wrong programmes is almost always a time zone offset, not a bad data source.</p>    </section>
+    <section class="section-pad">
+      <div class="section-heading reveal">
+        <h2>Connection limits and how they behave</h2>
+      </div>      <p class="reveal">Each plan allows a set number of simultaneous streams. When the limit is exceeded, the newer connection usually wins and the older one drops — which looks like a random disconnect to the person watching the older stream.</p>      <p class="reveal">If a device disconnects when someone else starts watching, that is the connection limit, not a fault. The fix is extra connections on the plan, not a new player.</p>    </section>
+    <section class="section-pad" id="faq">
+      <div class="section-heading reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2>Setup Guides questions</h2>
+      </div>
+      <div class="faq-list">        <details class="reveal"><summary>Should I use an M3U link or Xtream Codes login?</summary><p>Use Xtream login whenever the app supports it — it gives separate live, VOD and EPG sections. Use M3U only where the app or device requires it.</p></details>        <details class="reveal"><summary>Which app should I install first?</summary><p>TiviMate or IPTV Smarters on Android-based devices. On Apple TV or a Smart TV, choose a store player that accepts a remote M3U URL.</p></details>        <details class="reveal"><summary>Why is my EPG empty?</summary><p>The EPG source was not set, or the player did not refresh. Add the EPG URL and force a manual refresh.</p></details>        <details class="reveal"><summary>The guide loads but the programmes are wrong, why?</summary><p>Almost always a time zone mismatch set in the player. Correct the time zone and refresh the guide.</p></details>        <details class="reveal"><summary>Why does my stream stop when someone else starts watching?</summary><p>You have reached the plan's simultaneous connection limit. Extra connections are added to the plan, not to the player.</p></details>        <details class="reveal"><summary>What internet speed do I need?</summary><p>Around 25 Mbps is a practical floor for reliable HD, more headroom for 4K, and a wired connection is preferable to Wi-Fi at peak times.</p></details>      </div>
+    </section>
+    <section class="section-pad">
+      <div class="section-heading reveal">
+        <p class="eyebrow">RELATED GUIDES</p>
+        <h2>Continue with Strong8K IPTV</h2>
+      </div>
+      <div class="coverage-tags reveal">
+        <a class="badge" href="https://strong8k-streams.com/en/firestick">Firestick Setup</a>
+        <a class="badge" href="https://strong8k-streams.com/en/xtream-codes">Xtream Codes</a>
+        <a class="badge" href="https://strong8k-streams.com/en/smart-tv">Smart TV Setup</a>
+        <a class="badge" href="https://strong8k-streams.com/en/free-trial">Free IPTV Test</a>
+        <a class="badge" href="https://strong8k-streams.com/en/pricing">Pricing & Plans</a>
+        <a class="badge" href="https://strong8k-streams.com/en/reseller-panel">Reseller Panel</a>
+        <a class="badge" href="https://strong8k-streams.com/en/android-tv-box">Android TV Box</a>
+        <a class="badge" href="https://strong8k-streams.com/en/apple-tv">Apple TV Setup</a>
+      </div>
+    </section>
+
+    <section class="section-pad contact-final" id="contact">
+      <div class="reveal">
+        <p class="eyebrow">START NOW</p>
+        <h2>Ready to test Strong8K IPTV?</h2>
+        <p>Request a free test, choose a personal plan, or open a reseller panel.</p>
+        <div class="contact-row">
+          <a class="btn btn-primary" href="https://wa.me/8618573887383" target="_blank" rel="noopener">Chat on WhatsApp</a>
+          <a class="btn btn-ghost" href="https://t.me/IPTVstrong8k_admin" target="_blank" rel="noopener">Telegram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <nav aria-label="Footer navigation" class="footer-nav">
+      <a href="https://strong8k-streams.com/en/free-trial">Free Trial</a>
+      <a href="https://strong8k-streams.com/en/pricing">Pricing</a>
+      <a href="https://strong8k-streams.com/en/reseller-panel">Reseller Panel</a>
+      <a href="https://strong8k-streams.com/en/firestick">Firestick</a>
+      <a href="https://strong8k-streams.com/en/smart-tv">Smart TV</a>
+      <a href="https://strong8k-streams.com/en/android-tv-box">Android TV Box</a>
+      <a href="https://strong8k-streams.com/en/apple-tv">Apple TV</a>
+      <a href="https://strong8k-streams.com/en/mag-box">MAG Box</a>
+      <a href="https://strong8k-streams.com/en/setup-guides">Setup Guides</a>
+      <a href="https://strong8k-streams.com/en/channel-list">Channel List</a>
+      <a href="https://strong8k-streams.com/en/xtream-codes">Xtream Codes</a>
+      <a href="https://strong8k-streams.com/en/strong-8k-vs-trex-4k">8K vs Trex 4K</a>
+    </nav>
+    <p>© 2026 Strong8K IPTV. All rights reserved.</p>
+    <p>Channel and VOD availability may vary by region, device and source.</p>
+  </footer>
+  <a class="floating-contact floating-whatsapp" href="https://wa.me/8618573887383" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">WhatsApp</a>
+  <script src="/assets/js/main.js" defer></script>
+</body>
+</html>

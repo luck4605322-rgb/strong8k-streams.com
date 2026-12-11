@@ -1,56 +1,93 @@
-# Strong8K Cloudflare Pages routing
-# Canonical URLs are extensionless. Explicitly retire .html and legacy directory URLs.
+# Strong8K Cloudflare Pages routing (2026-12-11 SEO consolidation)
+# Single-hop 301 rules only, no redirect chains.
+# Retired machine-translated locales (int duplicate pages) 301 to the English home page.
+# Their HTML files stay in the repo for rollback; the 301 rules below take precedence.
+
+# --- Home ---
 /index.html / 301
+
+# --- Real translations: .html and directory forms -> extensionless URL ---
 /es.html /es 301
-/fr.html /fr 301
-/de.html /de 301
-/pt.html /pt 301
-/it.html /it 301
-/nl.html /nl 301
-/pl.html /pl 301
-/sv.html /sv 301
-/no.html /no 301
-/da.html /da 301
-/fi.html /fi 301
-/cs.html /cs 301
-/sk.html /sk 301
-/hu.html /hu 301
-/ro.html /ro 301
-/bg.html /bg 301
-/el.html /el 301
-/hr.html /hr 301
-/sl.html /sl 301
-/et.html /et 301
-/lv.html /lv 301
-/lt.html /lt 301
-/uk.html /uk 301
-
-# Cloudflare Pages natively maps /de to de.html, /fr to fr.html, etc.
-# Do not add extensionless-to-html 200 rewrites here; they create self-redirect loops.
-
-# Legacy directory-style language URLs from earlier deployments.
 /es/ /es 301
+/fr.html /fr 301
 /fr/ /fr 301
+/de.html /de 301
 /de/ /de 301
+/pt.html /pt 301
 /pt/ /pt 301
-/it/ /it 301
-/nl/ /nl 301
-/pl/ /pl 301
-/sv/ /sv 301
-/no/ /no 301
-/da/ /da 301
-/fi/ /fi 301
-/cs/ /cs 301
-/sk/ /sk 301
-/hu/ /hu 301
-/ro/ /ro 301
-/bg/ /bg 301
-/el/ /el 301
-/hr/ /hr 301
-/sl/ /sl 301
-/et/ /et 301
-/lv/ /lv 301
-/lt/ /lt 301
-/uk/ /uk 301
 
-# Do not add a SPA catch-all here; missing URLs should return 404.html with a real 404 status.
+# --- Retired pseudo-locale pages: html / extensionless / directory -> home ---
+/it.html / 301
+/it / 301
+/it/ / 301
+/nl.html / 301
+/nl / 301
+/nl/ / 301
+/pl.html / 301
+/pl / 301
+/pl/ / 301
+/sv.html / 301
+/sv / 301
+/sv/ / 301
+/no.html / 301
+/no / 301
+/no/ / 301
+/da.html / 301
+/da / 301
+/da/ / 301
+/fi.html / 301
+/fi / 301
+/fi/ / 301
+/cs.html / 301
+/cs / 301
+/cs/ / 301
+/sk.html / 301
+/sk / 301
+/sk/ / 301
+/hu.html / 301
+/hu / 301
+/hu/ / 301
+/ro.html / 301
+/ro / 301
+/ro/ / 301
+/bg.html / 301
+/bg / 301
+/bg/ / 301
+/el.html / 301
+/el / 301
+/el/ / 301
+/hr.html / 301
+/hr / 301
+/hr/ / 301
+/sl.html / 301
+/sl / 301
+/sl/ / 301
+/et.html / 301
+/et / 301
+/et/ / 301
+/lv.html / 301
+/lv / 301
+/lv/ / 301
+/lt.html / 301
+/lt / 301
+/lt/ / 301
+/uk.html / 301
+/uk / 301
+/uk/ / 301
+
+# --- English landing pages: .html -> extensionless, /en/ -> hub ---
+/en/free-trial.html /en/free-trial 301
+/en/pricing.html /en/pricing 301
+/en/reseller-panel.html /en/reseller-panel 301
+/en/firestick.html /en/firestick 301
+/en/smart-tv.html /en/smart-tv 301
+/en/android-tv-box.html /en/android-tv-box 301
+/en/apple-tv.html /en/apple-tv 301
+/en/mag-box.html /en/mag-box 301
+/en/setup-guides.html /en/setup-guides 301
+/en/channel-list.html /en/channel-list 301
+/en/xtream-codes.html /en/xtream-codes 301
+/en/strong-8k-vs-trex-4k.html /en/strong-8k-vs-trex-4k 301
+/en/ /en/setup-guides 301
+
+# No SPA catch-all: unknown URLs must return a real 404.
